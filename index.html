@@ -1,0 +1,1819 @@
+<!doctype html>
+<html lang="es" class="scroll-smooth overflow-x-hidden">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SERAUTO Taller Automotriz — Chiclayo, Lambayeque, Perú</title>
+    <meta
+      name="description"
+      content="Taller automotriz empresarial en Chiclayo, Lambayeque, Perú. Especialistas en mantenimiento preventivo, diagnóstico computarizado, mecánica general, frenos, suspensión, cambio de aceite y flotas corporativas."
+    />
+    <meta property="og:title" content="SERAUTO Taller Automotriz — Chiclayo, Perú" />
+    <meta
+      property="og:description"
+      content="Centro de servicio automotriz multimarca en Chiclayo. Diagnóstico electrónico, repuestos certificados OEM, atención a flotas y entrega puntual garantizada."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Google Fonts: Barlow Condensed (Display) + Plus Jakarta Sans (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              carbon: '#0A0A0A',
+              graphite: '#171717',
+              steel: '#404040',
+              accent: '#DC2626',
+              accentHover: '#B91C1C',
+            },
+            fontFamily: {
+              display: ['"Barlow Condensed"', 'sans-serif'],
+              sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+      :root {
+        color-scheme: light;
+      }
+
+      html {
+        scroll-padding-top: 3.75rem;
+        overflow-x: hidden;
+      }
+
+      @media (min-width: 768px) {
+        html {
+          scroll-padding-top: 5rem;
+        }
+      }
+
+      body {
+        background-color: #ffffff;
+        color: #171717;
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-size: 1rem;
+        line-height: 1.6;
+        overflow-x: hidden;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+
+      .font-display-heading {
+        font-family: 'Barlow Condensed', sans-serif;
+        text-wrap: balance;
+      }
+
+      .tabular-nums {
+        font-variant-numeric: tabular-nums;
+      }
+
+      /* Retícula técnica sutil para profundidad corporativa */
+      .workshop-grid-bg {
+        background-image:
+          linear-gradient(to right, rgba(10, 10, 10, 0.035) 1px, transparent 1px),
+          linear-gradient(to bottom, rgba(10, 10, 10, 0.035) 1px, transparent 1px);
+        background-size: 3.5rem 3.5rem;
+      }
+
+
+      /* Enlace activo de navegación */
+      .nav-link.is-active {
+        color: #0a0a0a;
+      }
+      .nav-link.is-active::after {
+        width: 100%;
+      }
+
+      /* Ocultar scrollbar horizontal en carrusel móvil manteniendo desplazamiento nativo */
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+
+      input[type='date']::-webkit-calendar-picker-indicator {
+        cursor: pointer;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto !important;
+        }
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-white text-neutral-900 text-base antialiased max-w-full overflow-x-hidden selection:bg-[#DC2626] selection:text-white">
+    <!-- ========================================================= -->
+    <!-- 1. BARRA DE NAVEGACIÓN FIJA (Contrato estricto 3 Zonas)   -->
+    <!-- ========================================================= -->
+    <header
+      id="navbar"
+      class="fixed top-0 inset-x-0 z-50 h-14 sm:h-16 md:h-20 bg-white/95 backdrop-blur-sm border-b border-neutral-200 transition-shadow duration-200"
+    >
+      <div class="max-w-7xl mx-auto h-full px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4 md:gap-8">
+        <!-- Zona 1: Marca -->
+        <a
+          href="#inicio"
+          class="flex items-center min-h-[44px] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#DC2626] rounded"
+          aria-label="SERAUTO Inicio"
+        >
+          <span class="inline-flex items-center justify-center h-11 sm:h-12 md:h-16 aspect-[660/408] max-w-full shrink-0">
+            <img
+              src="/assets/aistudio/aasd_46b576b2.png"
+              alt="Logo SERAUTO Taller Automotriz"
+              referrerpolicy="no-referrer"
+              loading="eager"
+              decoding="async"
+              class="w-full h-full object-contain"
+              onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 140 40%22%3E%3Ctext x=%224%22 y=%2228%22 font-family=%22sans-serif%22 font-weight=%22800%22 font-size=%2224%22 fill=%22%230a0a0a%22%3ESER%3Ctspan fill=%22%23dc2626%22%3EAUTO%3C/tspan%3E%3C/text%3E%3C/svg%3E';"
+            />
+          </span>
+        </a>
+
+        <!-- Zona 2: Enlaces de navegación en escritorio -->
+        <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-7 text-base font-medium text-neutral-600">
+          <a
+            href="#inicio"
+            data-nav-target="inicio"
+            class="nav-link relative py-2 hover:text-neutral-950 transition-colors duration-150 whitespace-nowrap shrink-0 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-0.5 after:bg-[#DC2626] hover:after:w-full after:transition-all after:duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#DC2626] rounded"
+          >
+            Inicio
+          </a>
+          <a
+            href="#servicios"
+            data-nav-target="servicios"
+            class="nav-link relative py-2 hover:text-neutral-950 transition-colors duration-150 whitespace-nowrap shrink-0 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-0.5 after:bg-[#DC2626] hover:after:w-full after:transition-all after:duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#DC2626] rounded"
+          >
+            Servicios
+          </a>
+          <a
+            href="#nosotros"
+            data-nav-target="nosotros"
+            class="nav-link relative py-2 hover:text-neutral-950 transition-colors duration-150 whitespace-nowrap shrink-0 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-0.5 after:bg-[#DC2626] hover:after:w-full after:transition-all after:duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#DC2626] rounded"
+          >
+            Nosotros
+          </a>
+          <a
+            href="#testimonios"
+            data-nav-target="testimonios"
+            class="nav-link relative py-2 hover:text-neutral-950 transition-colors duration-150 whitespace-nowrap shrink-0 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-0.5 after:bg-[#DC2626] hover:after:w-full after:transition-all after:duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#DC2626] rounded"
+          >
+            Casos Reales
+          </a>
+          <a
+            href="#contacto"
+            data-nav-target="contacto"
+            class="nav-link relative py-2 hover:text-neutral-950 transition-colors duration-150 whitespace-nowrap shrink-0 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-0.5 after:bg-[#DC2626] hover:after:w-full after:transition-all after:duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#DC2626] rounded"
+          >
+            Contacto
+          </a>
+        </nav>
+
+        <!-- Zona 3: Acción primaria + botón menú móvil táctil -->
+        <div class="flex items-center gap-3 shrink-0">
+          <a
+            href="#contacto"
+            class="hidden sm:inline-flex items-center justify-center gap-2 min-h-[44px] md:min-h-[48px] bg-[#DC2626] hover:bg-[#B91C1C] text-white font-semibold text-base px-5 py-2.5 rounded-lg transition-colors duration-150 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-950"
+          >
+            <i data-lucide="calendar-check" class="w-4 h-4"></i>
+            <span>Agendar Cita</span>
+          </a>
+
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            aria-label="Abrir menú de navegación"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            class="md:hidden inline-flex items-center justify-center min-w-[44px] min-h-[44px] rounded-lg border border-neutral-300 bg-neutral-100 text-neutral-900 hover:bg-neutral-200 transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#DC2626]"
+          >
+            <i id="menu-icon-open" data-lucide="menu" class="w-5 h-5"></i>
+            <i id="menu-icon-close" data-lucide="x" class="w-5 h-5 hidden"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Menú Móvil Corporativo Desplegable -->
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden bg-white border-b border-neutral-200 shadow-2xl max-h-[calc(100dvh-3.5rem)] overflow-y-auto"
+      >
+        <nav aria-label="Navegación móvil" class="px-4 py-3 flex flex-col divide-y divide-neutral-100">
+          <a
+            href="#inicio"
+            class="mobile-nav-link flex items-center justify-between min-h-[48px] px-2 py-3 text-base font-medium text-neutral-900 hover:text-[#DC2626] transition-colors"
+          >
+            <span>Inicio</span>
+            <i data-lucide="chevron-right" class="w-4 h-4 text-neutral-400"></i>
+          </a>
+          <a
+            href="#servicios"
+            class="mobile-nav-link flex items-center justify-between min-h-[48px] px-2 py-3 text-base font-medium text-neutral-900 hover:text-[#DC2626] transition-colors"
+          >
+            <span>Especialidades Técnicas</span>
+            <i data-lucide="chevron-right" class="w-4 h-4 text-neutral-400"></i>
+          </a>
+          <a
+            href="#nosotros"
+            class="mobile-nav-link flex items-center justify-between min-h-[48px] px-2 py-3 text-base font-medium text-neutral-900 hover:text-[#DC2626] transition-colors"
+          >
+            <span>Estándar Operativo</span>
+            <i data-lucide="chevron-right" class="w-4 h-4 text-neutral-400"></i>
+          </a>
+          <a
+            href="#testimonios"
+            class="mobile-nav-link flex items-center justify-between min-h-[48px] px-2 py-3 text-base font-medium text-neutral-900 hover:text-[#DC2626] transition-colors"
+          >
+            <span>Casos Reales</span>
+            <i data-lucide="chevron-right" class="w-4 h-4 text-neutral-400"></i>
+          </a>
+          <a
+            href="#contacto"
+            class="mobile-nav-link flex items-center justify-between min-h-[48px] px-2 py-3 text-base font-medium text-neutral-900 hover:text-[#DC2626] transition-colors"
+          >
+            <span>Sede y Reservas</span>
+            <i data-lucide="chevron-right" class="w-4 h-4 text-neutral-400"></i>
+          </a>
+        </nav>
+
+        <div class="px-4 pb-4 pt-2 bg-neutral-50 border-t border-neutral-200 space-y-3">
+          <div class="flex items-center justify-between text-sm text-neutral-600">
+            <span>Calle Vicente Ruso 351, Chiclayo</span>
+            <a href="tel:+51985639002" class="font-semibold text-neutral-950 tabular-nums">+51 985 639 002</a>
+          </div>
+          <a
+            href="#contacto"
+            class="mobile-nav-link w-full min-h-[48px] inline-flex items-center justify-center gap-2 bg-[#DC2626] hover:bg-[#B91C1C] text-white font-semibold text-base px-5 py-3 rounded-lg transition-colors"
+          >
+            <i data-lucide="calendar-check" class="w-4 h-4"></i>
+            <span>Agendar Cita Técnica</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="w-full max-w-full overflow-x-hidden">
+      <!-- ========================================================= -->
+      <!-- 2. VISTA PRINCIPAL EMPRESARIAL (MÓVIL EDITORIAL + HERO)   -->
+      <!-- ========================================================= -->
+      <section id="inicio" class="relative pt-14 sm:pt-16 md:pt-20 overflow-hidden bg-[#0A0A0A]">
+        <!-- Vista de imagen nítida en móvil (16:9 arriba para lucir las bahías reales sin texto encima) -->
+        <div class="lg:hidden relative w-full aspect-[16/10] bg-[#0A0A0A] overflow-hidden">
+          <img
+            src="/assets/aistudio/image_3f3a10ef.png"
+            alt="Bahías de servicio y elevadores hidráulicos en las instalaciones de SERAUTO Chiclayo"
+            referrerpolicy="no-referrer"
+            loading="eager"
+            decoding="async"
+            class="w-full h-full object-cover object-center"
+            onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1600 900%22%3E%3Cdefs%3E%3ClinearGradient id=%22bg%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%25%22 stop-color=%22%23050505%22/%3E%3Cstop offset=%22100%25%22 stop-color=%22%23171717%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%221600%22 height=%22900%22 fill=%22url(%23bg)%22/%3E%3C/svg%3E';"
+          />
+          <div
+            class="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#0A0A0A] to-transparent"
+            aria-hidden="true"
+          ></div>
+        </div>
+
+        <div class="relative lg:min-h-[42rem] flex items-center bg-[#0A0A0A]">
+          <!-- Fondo arquitectónico en escritorio -->
+          <div class="hidden lg:block absolute inset-0 z-0 bg-[#0A0A0A]">
+            <img
+              src="/assets/aistudio/image_3f3a10ef.png"
+              alt="Bahías de servicio y elevadores hidráulicos en las instalaciones de SERAUTO Chiclayo"
+              referrerpolicy="no-referrer"
+              loading="eager"
+              decoding="async"
+              class="w-full h-full object-cover object-center opacity-80"
+              onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1600 900%22%3E%3Cdefs%3E%3ClinearGradient id=%22bg%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%25%22 stop-color=%22%23050505%22/%3E%3Cstop offset=%2255%22 stop-color=%22%230a0a0a%22/%3E%3Cstop offset=%22100%25%22 stop-color=%22%23171717%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%221600%22 height=%22900%22 fill=%22url(%23bg)%22/%3E%3C/svg%3E';"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-r from-[#0A0A0A]/95 via-[#0A0A0A]/80 to-[#0A0A0A]/25"
+              aria-hidden="true"
+            ></div>
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-[#0A0A0A]/90 via-transparent to-[#0A0A0A]/40"
+              aria-hidden="true"
+            ></div>
+          </div>
+
+          <!-- Contenido del Hero -->
+          <div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-8 sm:py-14 lg:py-24">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-end">
+              <div class="lg:col-span-8">
+                <!-- Metadatos limpios sin píldoras -->
+                <p class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm sm:text-base font-medium text-[#F87171] tracking-wide mb-2.5 sm:mb-5">
+                  <span>Chiclayo, Lambayeque</span>
+                  <span aria-hidden="true" class="text-neutral-500">·</span>
+                  <span>Centro Automotriz Multimarca</span>
+                  <span aria-hidden="true" class="text-neutral-500">·</span>
+                  <span>Particulares y Flotas</span>
+                </p>
+
+                <h1
+                  class="font-display-heading font-bold text-white leading-[1.04] tracking-tight mb-3 sm:mb-6"
+                  style="font-size: clamp(2rem, 5vw, 4.15rem);"
+                >
+                  Ingeniería automotriz, diagnóstico preciso y respaldo empresarial en Chiclayo
+                </h1>
+
+                <p class="text-base sm:text-lg text-neutral-300 lg:text-neutral-200 leading-relaxed max-w-2xl mb-6 sm:mb-9">
+                  Operamos con protocolos técnicos estandarizados, escáner multimarca de última generación y repuestos
+                  originales OEM para garantizar la disponibilidad y seguridad de tu vehículo o flota comercial.
+                </p>
+
+                <!-- Botones de Acción (1 CTA primario + secundario sobrio) -->
+                <div class="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4">
+                  <a
+                    href="#contacto"
+                    class="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2.5 bg-[#DC2626] hover:bg-[#B91C1C] active:scale-[0.99] text-white font-semibold text-base px-6 py-3 rounded-lg transition-all duration-150 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                  >
+                    <i data-lucide="calendar-check" class="w-4 h-4"></i>
+                    <span>Reservar cita técnica</span>
+                  </a>
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=Calle+Vicente+Ruso+351,+Chiclayo,+Peru"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2.5 bg-neutral-900 lg:bg-neutral-950/75 hover:bg-neutral-800 text-white font-semibold text-base px-6 py-3 rounded-lg border border-white/20 hover:border-white/40 transition-colors duration-150 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#DC2626]"
+                  >
+                    <span>Encuéntranos aquí</span>
+                    <i data-lucide="map-pin" class="w-4 h-4 text-[#EF4444]"></i>
+                  </a>
+                </div>
+
+                <!-- Ficha compacta de sede en móvil (visible en móvil/tablet debajo de los botones) -->
+                <div class="mt-6 pt-5 border-t border-white/15 grid grid-cols-2 gap-4 text-sm lg:hidden">
+                  <div>
+                    <p class="text-neutral-400">Sede Chiclayo</p>
+                    <p class="text-white font-medium mt-0.5">Calle Vicente Ruso 351</p>
+                  </div>
+                  <div>
+                    <p class="text-neutral-400">Horario continuo</p>
+                    <p class="text-white font-medium tabular-nums mt-0.5">Lun–Sáb · 8:00 a.m. – 6:00 p.m.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Ficha técnica lateral de sede en escritorio -->
+              <div class="lg:col-span-4 hidden lg:block">
+                <div class="rounded-xl bg-[#0A0A0A]/85 backdrop-blur-md border border-white/15 p-6 text-white">
+                  <p class="text-sm font-semibold text-[#F87171] mb-1">Sede Chiclayo</p>
+                  <p class="font-display-heading text-2xl font-bold text-white mb-4">
+                    Calle Vicente Ruso 351
+                  </p>
+                  <dl class="space-y-3 border-t border-white/15 pt-4 text-sm">
+                    <div class="flex items-center justify-between gap-4">
+                      <dt class="text-neutral-400">Lun – Vie</dt>
+                      <dd class="font-medium text-neutral-100 tabular-nums">8:00 a.m. – 6:00 p.m.</dd>
+                    </div>
+                    <div class="flex items-center justify-between gap-4">
+                      <dt class="text-neutral-400">Sábados</dt>
+                      <dd class="font-medium text-neutral-100 tabular-nums">8:00 a.m. – 6:00 p.m.</dd>
+                    </div>
+                    <div class="flex items-center justify-between gap-4">
+                      <dt class="text-neutral-400">Central Directa</dt>
+                      <dd class="font-semibold text-white tabular-nums">+51 985 639 002</dd>
+                    </div>
+                  </dl>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Franja Corporativa de Indicadores Operativos (2x2 en móvil, 4 cols en escritorio) -->
+        <div class="relative z-10 border-t border-b border-neutral-200 bg-white">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <dl class="grid grid-cols-2 lg:grid-cols-4 gap-px bg-neutral-200 -mx-4 sm:mx-0">
+              <div class="bg-white p-4 sm:py-6 sm:px-0 sm:pr-6">
+                <dt class="text-xs sm:text-sm text-neutral-500">Trayectoria regional</dt>
+                <dd class="font-display-heading text-2xl sm:text-3xl font-bold text-neutral-950 tabular-nums mt-0.5">
+                  +12 años
+                </dd>
+              </div>
+              <div class="bg-white p-4 sm:py-6 sm:px-6">
+                <dt class="text-xs sm:text-sm text-neutral-500">Trazabilidad técnica</dt>
+                <dd class="font-display-heading text-2xl sm:text-3xl font-bold text-neutral-950 tabular-nums mt-0.5">
+                  100% OEM
+                </dd>
+              </div>
+              <div class="bg-white p-4 sm:py-6 sm:px-6">
+                <dt class="text-xs sm:text-sm text-neutral-500">Checklist de ingreso</dt>
+                <dd class="font-display-heading text-2xl sm:text-3xl font-bold text-neutral-950 tabular-nums mt-0.5">
+                  40 puntos
+                </dd>
+              </div>
+              <div class="bg-white p-4 sm:py-6 sm:px-0 sm:pl-6">
+                <dt class="text-xs sm:text-sm text-neutral-500">Cobertura</dt>
+                <dd class="font-display-heading text-2xl sm:text-3xl font-bold text-[#DC2626] tabular-nums mt-0.5">
+                  Autos y Flotas
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- 3. VISTA DE SERVICIOS (BENTO ASIMÉTRICO + ERGONOMÍA MÓVIL)-->
+      <!-- ========================================================= -->
+      <section id="servicios" class="py-10 sm:py-16 lg:py-24 bg-white workshop-grid-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <!-- Encabezado de sección -->
+          <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-3 sm:gap-6 mb-7 sm:mb-10">
+            <div class="max-w-2xl">
+              <p class="text-sm sm:text-base font-semibold text-[#DC2626] tracking-wide mb-1.5 sm:mb-2">
+                Divisiones Técnicas SERAUTO
+              </p>
+              <h2 class="font-display-heading text-2xl sm:text-4xl lg:text-5xl font-bold text-neutral-950 leading-tight">
+                Soluciones integrales por especialidad automotriz
+              </h2>
+            </div>
+            <p class="text-neutral-600 text-base max-w-md leading-relaxed">
+              Toca cualquier especialidad para cotizar o prellenar tu cita técnica en nuestro taller de Chiclayo.
+            </p>
+          </div>
+
+          <!-- Cuadrícula Bento Asimétrica -->
+          <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+            <!-- 01. Mecánica General -->
+            <button
+              type="button"
+              data-service="Mecánica General"
+              class="service-card group w-full text-left bg-white hover:bg-neutral-50 active:scale-[0.99] border border-neutral-200 hover:border-[#DC2626] rounded-xl p-4 sm:p-7 transition-all duration-150 flex flex-col justify-between focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#DC2626]"
+            >
+              <div>
+                <div class="flex items-center justify-between mb-3.5 sm:mb-4">
+                  <span class="inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 rounded-lg bg-[#0A0A0A] text-white">
+                    <i data-lucide="wrench" class="w-5 h-5 text-[#EF4444]"></i>
+                  </span>
+                  <span class="font-display-heading text-xl font-bold text-neutral-300 group-hover:text-[#DC2626] tabular-nums transition-colors">
+                    01
+                  </span>
+                </div>
+                <p class="text-sm text-neutral-500 mb-1">Tren motriz · Transmisión · Refrigeración</p>
+                <h3 class="font-display-heading text-2xl font-bold text-neutral-950 mb-1.5 sm:mb-2">
+                  01. Mecánica General
+                </h3>
+                <p class="text-base text-neutral-600 leading-relaxed">
+                  Reparación mayor de motor, sistemas de distribución, embragues y enfriamiento bajo especificaciones de
+                  torque del fabricante.
+                </p>
+              </div>
+              <div class="mt-4 sm:mt-6 pt-3.5 sm:pt-4 border-t border-neutral-200 min-h-[44px] flex items-center justify-between text-base font-semibold text-[#DC2626]">
+                <span>Cotizar especialidad</span>
+                <i data-lucide="arrow-right" class="w-5 h-5 transition-transform duration-150 group-hover:translate-x-1"></i>
+              </div>
+            </button>
+
+            <!-- 02. Mantenimiento Preventivo (Tarjeta destacada empresarial) -->
+            <button
+              type="button"
+              data-service="Mantenimiento Preventivo"
+              class="service-card md:col-span-2 group w-full text-left bg-neutral-950 hover:bg-neutral-900 active:scale-[0.99] border border-neutral-800 hover:border-[#DC2626] rounded-xl p-4 sm:p-7 transition-all duration-150 flex flex-col justify-between focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#DC2626]"
+            >
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-5 items-start">
+                <div class="lg:col-span-7">
+                  <div class="flex items-center justify-between mb-3.5 sm:mb-4">
+                    <span class="inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 rounded-lg bg-[#DC2626] text-white">
+                      <i data-lucide="shield-check" class="w-5 h-5"></i>
+                    </span>
+                    <span class="font-display-heading text-xl font-bold text-neutral-600 group-hover:text-[#EF4444] tabular-nums transition-colors lg:hidden">
+                      02
+                    </span>
+                  </div>
+                  <p class="text-sm text-[#F87171] mb-1">Programa por kilometraje · 5,000 a 100,000 km</p>
+                  <h3 class="font-display-heading text-2xl sm:text-3xl font-bold text-white mb-1.5 sm:mb-2">
+                    02. Mantenimiento Preventivo Certificado
+                  </h3>
+                  <p class="text-base text-neutral-300 leading-relaxed">
+                    Evita fallas imprevistas y protege el valor de tu vehículo o flota con nuestro protocolo de inspección
+                    de 40 puntos y reemplazo programado.
+                  </p>
+                </div>
+                <div class="lg:col-span-5 lg:border-l lg:border-neutral-800 lg:pl-6 flex flex-col justify-between h-full">
+                  <div class="hidden lg:flex items-center justify-end mb-3">
+                    <span class="font-display-heading text-2xl font-bold text-neutral-700 group-hover:text-[#EF4444] tabular-nums transition-colors">
+                      02
+                    </span>
+                  </div>
+                  <dl class="grid grid-cols-2 lg:grid-cols-1 gap-3 lg:gap-2.5 pt-3 border-t border-neutral-800 lg:border-t-0 lg:pt-0 text-sm text-neutral-300">
+                    <div class="lg:flex lg:justify-between lg:gap-4 lg:border-b lg:border-neutral-800 lg:pb-2">
+                      <dt class="text-neutral-400">Tiempo en bahía</dt>
+                      <dd class="font-semibold text-white tabular-nums mt-0.5 lg:mt-0">90 – 120 min</dd>
+                    </div>
+                    <div class="lg:flex lg:justify-between lg:gap-4 lg:border-b lg:border-neutral-800 lg:pb-2">
+                      <dt class="text-neutral-400">Incluye</dt>
+                      <dd class="font-semibold text-white mt-0.5 lg:mt-0">Bujías, filtros y escaneo</dd>
+                    </div>
+                    <div class="col-span-2 lg:col-span-1 lg:flex lg:justify-between lg:gap-4">
+                      <dt class="text-neutral-400">Entregable</dt>
+                      <dd class="font-semibold text-white mt-0.5 lg:mt-0">Reporte técnico digital</dd>
+                    </div>
+                  </dl>
+                </div>
+              </div>
+              <div class="mt-4 sm:mt-6 pt-3.5 sm:pt-4 border-t border-neutral-800 min-h-[44px] flex items-center justify-between text-base font-semibold text-white group-hover:text-[#F87171] transition-colors">
+                <span>Reservar mantenimiento preventivo</span>
+                <i data-lucide="arrow-right" class="w-5 h-5 text-[#EF4444] transition-transform duration-150 group-hover:translate-x-1"></i>
+              </div>
+            </button>
+
+            <!-- 03. Diagnóstico Computarizado (Tarjeta destacada empresarial) -->
+            <button
+              type="button"
+              data-service="Diagnóstico Computarizado"
+              class="service-card md:col-span-2 group w-full text-left bg-neutral-50 hover:bg-white active:scale-[0.99] border border-neutral-200 hover:border-[#DC2626] rounded-xl p-4 sm:p-7 transition-all duration-150 flex flex-col justify-between focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#DC2626]"
+            >
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-5 items-start">
+                <div class="lg:col-span-7">
+                  <div class="flex items-center justify-between mb-3.5 sm:mb-4">
+                    <span class="inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 rounded-lg bg-[#0A0A0A] text-white">
+                      <i data-lucide="cpu" class="w-5 h-5 text-[#EF4444]"></i>
+                    </span>
+                    <span class="font-display-heading text-xl font-bold text-neutral-300 group-hover:text-[#DC2626] tabular-nums transition-colors lg:hidden">
+                      03
+                    </span>
+                  </div>
+                  <p class="text-sm text-neutral-500 mb-1">Telemetría OBD-II · ECU · ABS · Airbag</p>
+                  <h3 class="font-display-heading text-2xl sm:text-3xl font-bold text-neutral-950 mb-1.5 sm:mb-2">
+                    03. Diagnóstico Electrónico Computarizado
+                  </h3>
+                  <p class="text-base text-neutral-600 leading-relaxed">
+                    Lectura en tiempo real de parámetros de inyección, sensores de oxígeno, transmisión y módulos
+                    electrónicos para atacar la causa raíz sin cambiar piezas al azar.
+                  </p>
+                </div>
+                <div class="lg:col-span-5 lg:border-l lg:border-neutral-200 lg:pl-6">
+                  <div class="hidden lg:flex items-center justify-end mb-3">
+                    <span class="font-display-heading text-2xl font-bold text-neutral-300 group-hover:text-[#DC2626] tabular-nums transition-colors">
+                      03
+                    </span>
+                  </div>
+                  <dl class="grid grid-cols-2 lg:grid-cols-1 gap-3 lg:gap-2.5 pt-3 border-t border-neutral-200 lg:border-t-0 lg:pt-0 text-sm">
+                    <div class="lg:flex lg:justify-between lg:gap-4 lg:border-b lg:border-neutral-200 lg:pb-2">
+                      <dt class="text-neutral-500">Cobertura</dt>
+                      <dd class="font-semibold text-neutral-950 mt-0.5 lg:mt-0">Gasolina, Diésel e Híbridos</dd>
+                    </div>
+                    <div class="lg:flex lg:justify-between lg:gap-4 lg:border-b lg:border-neutral-200 lg:pb-2">
+                      <dt class="text-neutral-500">Tiempo</dt>
+                      <dd class="font-semibold text-neutral-950 tabular-nums mt-0.5 lg:mt-0">35 – 45 min</dd>
+                    </div>
+                    <div class="col-span-2 lg:col-span-1 lg:flex lg:justify-between lg:gap-4">
+                      <dt class="text-neutral-500">Informe</dt>
+                      <dd class="font-semibold text-neutral-950 mt-0.5 lg:mt-0">Códigos DTC + Plan de acción</dd>
+                    </div>
+                  </dl>
+                </div>
+              </div>
+              <div class="mt-4 sm:mt-6 pt-3.5 sm:pt-4 border-t border-neutral-200 min-h-[44px] flex items-center justify-between text-base font-semibold text-[#DC2626]">
+                <span>Solicitar escaneo electrónico</span>
+                <i data-lucide="arrow-right" class="w-5 h-5 transition-transform duration-150 group-hover:translate-x-1"></i>
+              </div>
+            </button>
+
+            <!-- 04. Frenos y Suspensión -->
+            <button
+              type="button"
+              data-service="Frenos y Suspensión"
+              class="service-card group w-full text-left bg-white hover:bg-neutral-50 active:scale-[0.99] border border-neutral-200 hover:border-[#DC2626] rounded-xl p-4 sm:p-7 transition-all duration-150 flex flex-col justify-between focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#DC2626]"
+            >
+              <div>
+                <div class="flex items-center justify-between mb-3.5 sm:mb-4">
+                  <span class="inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 rounded-lg bg-[#0A0A0A] text-white">
+                    <i data-lucide="disc" class="w-5 h-5 text-[#EF4444]"></i>
+                  </span>
+                  <span class="font-display-heading text-xl font-bold text-neutral-300 group-hover:text-[#DC2626] tabular-nums transition-colors">
+                    04
+                  </span>
+                </div>
+                <p class="text-sm text-neutral-500 mb-1">Seguridad activa · Chasis</p>
+                <h3 class="font-display-heading text-2xl font-bold text-neutral-950 mb-1.5 sm:mb-2">
+                  04. Frenos y Suspensión
+                </h3>
+                <p class="text-base text-neutral-600 leading-relaxed">
+                  Cambio de pastillas y zapatas, rectificado de discos, purga DOT 4, amortiguadores, rótulas y terminales
+                  de dirección.
+                </p>
+              </div>
+              <div class="mt-4 sm:mt-6 pt-3.5 sm:pt-4 border-t border-neutral-200 min-h-[44px] flex items-center justify-between text-base font-semibold text-[#DC2626]">
+                <span>Agendar revisión de frenos</span>
+                <i data-lucide="arrow-right" class="w-5 h-5 transition-transform duration-150 group-hover:translate-x-1"></i>
+              </div>
+            </button>
+
+            <!-- 05. Cambio de Aceite y Filtros -->
+            <button
+              type="button"
+              data-service="Cambio de Aceite y Filtros"
+              class="service-card group w-full text-left bg-white hover:bg-neutral-50 active:scale-[0.99] border border-neutral-200 hover:border-[#DC2626] rounded-xl p-4 sm:p-7 transition-all duration-150 flex flex-col justify-between focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#DC2626]"
+            >
+              <div>
+                <div class="flex items-center justify-between mb-3.5 sm:mb-4">
+                  <span class="inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 rounded-lg bg-[#0A0A0A] text-white">
+                    <i data-lucide="droplets" class="w-5 h-5 text-[#EF4444]"></i>
+                  </span>
+                  <span class="font-display-heading text-xl font-bold text-neutral-300 group-hover:text-[#DC2626] tabular-nums transition-colors">
+                    05
+                  </span>
+                </div>
+                <p class="text-sm text-neutral-500 mb-1">Lubricación sintética · Liqui Moly / OEM</p>
+                <h3 class="font-display-heading text-2xl font-bold text-neutral-950 mb-1.5 sm:mb-2">
+                  05. Cambio de Aceite y Filtros
+                </h3>
+                <p class="text-base text-neutral-600 leading-relaxed">
+                  Lubricantes 100% sintéticos según viscosidad de fábrica (0W-20, 5W-30, 5W-40) y reemplazo de filtros de
+                  aceite, aire y cabina.
+                </p>
+              </div>
+              <div class="mt-4 sm:mt-6 pt-3.5 sm:pt-4 border-t border-neutral-200 min-h-[44px] flex items-center justify-between text-base font-semibold text-[#DC2626]">
+                <span>Agendar cambio de aceite</span>
+                <i data-lucide="arrow-right" class="w-5 h-5 transition-transform duration-150 group-hover:translate-x-1"></i>
+              </div>
+            </button>
+
+            <!-- 06. Aire Acondicionado -->
+            <button
+              type="button"
+              data-service="Aire Acondicionado"
+              class="service-card md:col-span-2 lg:col-span-2 group w-full text-left bg-white hover:bg-neutral-50 active:scale-[0.99] border border-neutral-200 hover:border-[#DC2626] rounded-xl p-4 sm:p-7 transition-all duration-150 flex flex-col justify-between focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#DC2626]"
+            >
+              <div class="grid grid-cols-1 sm:grid-cols-12 gap-4 items-start">
+                <div class="sm:col-span-8">
+                  <div class="flex items-center justify-between mb-3.5 sm:mb-4">
+                    <span class="inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 rounded-lg bg-[#0A0A0A] text-white">
+                      <i data-lucide="wind" class="w-5 h-5 text-[#EF4444]"></i>
+                    </span>
+                    <span class="font-display-heading text-xl font-bold text-neutral-300 group-hover:text-[#DC2626] tabular-nums transition-colors sm:hidden">
+                      06
+                    </span>
+                  </div>
+                  <p class="text-sm text-neutral-500 mb-1">Climatización automotriz · Detección UV</p>
+                  <h3 class="font-display-heading text-2xl font-bold text-neutral-950 mb-1.5 sm:mb-2">
+                    06. Aire Acondicionado Automotriz
+                  </h3>
+                  <p class="text-base text-neutral-600 leading-relaxed">
+                    Carga de gas refrigerante con estación automatizada, detección electrónica de microfugas con tinte UV,
+                    mantenimiento de compresor y sanitización de ductos ideal para el clima de Chiclayo.
+                  </p>
+                </div>
+                <div class="sm:col-span-4 sm:border-l sm:border-neutral-200 sm:pl-5 flex flex-col justify-between h-full">
+                  <div class="hidden sm:flex justify-end mb-3">
+                    <span class="font-display-heading text-xl font-bold text-neutral-300 group-hover:text-[#DC2626] tabular-nums transition-colors">
+                      06
+                    </span>
+                  </div>
+                  <p class="text-sm text-neutral-600 leading-relaxed pt-2 border-t border-neutral-100 sm:border-t-0 sm:pt-0">
+                    Incluye medición digital de temperatura en cabina y prueba de estanqueidad por vacío.
+                  </p>
+                </div>
+              </div>
+              <div class="mt-4 sm:mt-6 pt-3.5 sm:pt-4 border-t border-neutral-200 min-h-[44px] flex items-center justify-between text-base font-semibold text-[#DC2626]">
+                <span>Agendar servicio de climatización</span>
+                <i data-lucide="arrow-right" class="w-5 h-5 transition-transform duration-150 group-hover:translate-x-1"></i>
+              </div>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- 4. VISTA EMPRESARIAL: PROCESO, RESPALDO Y MARCAS          -->
+      <!-- ========================================================= -->
+      <section id="nosotros" class="py-10 sm:py-16 lg:py-24 bg-neutral-50 border-t border-neutral-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-12 items-stretch">
+            <!-- Columna Visual (16:10 compacto en móvil para mostrar el servicio sin ocupar toda la pantalla) -->
+            <div class="lg:col-span-5 flex flex-col">
+              <div class="relative rounded-xl overflow-hidden border border-neutral-200 bg-[#0A0A0A] w-full aspect-[16/10] sm:aspect-[4/3] lg:aspect-auto lg:flex-1 lg:min-h-full">
+                <img
+                  src="/assets/aistudio/image_f7d47a48.png"
+                  alt="Servicio técnico con lubricante sintético Liqui Moly 0W-20 en bahía de SERAUTO Chiclayo"
+                  referrerpolicy="no-referrer"
+                  loading="lazy"
+                  decoding="async"
+                  class="w-full h-full object-cover object-center"
+                  onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 800 900%22%3E%3Cdefs%3E%3ClinearGradient id=%22g2%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%25%22 stop-color=%22%230a0a0a%22/%3E%3Cstop offset=%22100%25%22 stop-color=%22%23171717%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%22800%22 height=%22900%22 fill=%22url(%23g2)%22/%3E%3Ctext x=%22400%22 y=%22450%22 text-anchor=%22middle%22 font-family=%22sans-serif%22 font-weight=%22700%22 font-size=%2242%22 fill=%22%23ffffff%22%3ESERAUTO%3C/text%3E%3C/svg%3E';"
+                />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-[#0A0A0A] via-[#0A0A0A]/40 to-transparent"
+                  aria-hidden="true"
+                ></div>
+
+                <!-- Bloque institucional sobre la foto (limpio y legible en móvil) -->
+                <div class="absolute bottom-0 inset-x-0 p-4 sm:p-8 flex items-end justify-between gap-4">
+                  <div>
+                    <div class="inline-flex items-center justify-center bg-white rounded-md px-2.5 py-1.5 w-[7.5rem] sm:w-[9.5rem] aspect-[660/408] max-w-full mb-2 sm:mb-3 shadow-md">
+                      <img
+                        src="/assets/aistudio/aasd_46b576b2.png"
+                        alt="SERAUTO Taller Automotriz"
+                        referrerpolicy="no-referrer"
+                        loading="lazy"
+                        decoding="async"
+                        class="w-full h-full object-contain"
+                        onerror="this.style.display='none'"
+                      />
+                    </div>
+                    <p class="text-white font-semibold text-base sm:text-lg leading-snug">
+                      Estándar técnico para particulares y flotas
+                    </p>
+                    <p class="hidden sm:block text-base text-neutral-200 mt-1 leading-relaxed">
+                      Atendemos sedanes, SUVs, pickups 4x4 de trabajo y unidades corporativas en toda la región Lambayeque.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Columna Empresarial: Diferenciales compactos en móvil + Flujo de Trabajo -->
+            <div class="lg:col-span-7 flex flex-col justify-center">
+              <p class="text-sm sm:text-base font-semibold text-[#DC2626] tracking-wide mb-1.5 sm:mb-2">
+                Estándar Operativo SERAUTO
+              </p>
+              <h2 class="font-display-heading text-2xl sm:text-4xl lg:text-5xl font-bold text-neutral-950 leading-tight mb-2.5 sm:mb-4">
+                Transparencia técnica, trazabilidad y entrega puntual
+              </h2>
+              <p class="text-neutral-600 text-base leading-relaxed mb-6 sm:mb-8 max-w-2xl">
+                Cada unidad sigue un flujo documentado. Eliminamos costos ocultos e informamos con evidencia fotográfica
+                antes de aprobar cualquier trabajo.
+              </p>
+
+              <!-- 4 Diferenciales: filas horizontales ágiles en móvil, grilla 2x2 en sm+ -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-5 mb-7 sm:mb-8">
+                <div class="bg-white border border-neutral-200 rounded-xl p-4 sm:p-5 flex items-start gap-3.5 sm:block">
+                  <div class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-[#0A0A0A] text-white shrink-0 sm:mb-3">
+                    <i data-lucide="award" class="w-5 h-5 text-[#EF4444]"></i>
+                  </div>
+                  <div class="min-w-0">
+                    <h3 class="font-display-heading text-xl font-bold text-neutral-950 mb-1 sm:mb-1.5">
+                      Garantía en repuestos originales
+                    </h3>
+                    <p class="text-base text-neutral-600 leading-relaxed">
+                      Piezas OEM y alternativas certificadas con garantía escrita en mano de obra y repuestos.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="bg-white border border-neutral-200 rounded-xl p-4 sm:p-5 flex items-start gap-3.5 sm:block">
+                  <div class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-[#0A0A0A] text-white shrink-0 sm:mb-3">
+                    <i data-lucide="user-check" class="w-5 h-5 text-[#EF4444]"></i>
+                  </div>
+                  <div class="min-w-0">
+                    <h3 class="font-display-heading text-xl font-bold text-neutral-950 mb-1 sm:mb-1.5">
+                      Técnicos especializados
+                    </h3>
+                    <p class="text-base text-neutral-600 leading-relaxed">
+                      Personal capacitado en motores a gasolina, diésel common-rail, electrónica y seguridad activa.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="bg-white border border-neutral-200 rounded-xl p-4 sm:p-5 flex items-start gap-3.5 sm:block">
+                  <div class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-[#0A0A0A] text-white shrink-0 sm:mb-3">
+                    <i data-lucide="file-check-2" class="w-5 h-5 text-[#EF4444]"></i>
+                  </div>
+                  <div class="min-w-0">
+                    <h3 class="font-display-heading text-xl font-bold text-neutral-950 mb-1 sm:mb-1.5">
+                      Presupuesto previo aprobado
+                    </h3>
+                    <p class="text-base text-neutral-600 leading-relaxed">
+                      Cotización desglosada de piezas y mano de obra antes de intervenir tu auto, sin sorpresas.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="bg-white border border-neutral-200 rounded-xl p-4 sm:p-5 flex items-start gap-3.5 sm:block">
+                  <div class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-[#0A0A0A] text-white shrink-0 sm:mb-3">
+                    <i data-lucide="building-2" class="w-5 h-5 text-[#EF4444]"></i>
+                  </div>
+                  <div class="min-w-0">
+                    <h3 class="font-display-heading text-xl font-bold text-neutral-950 mb-1 sm:mb-1.5">
+                      Gestión de flotas y facturación
+                    </h3>
+                    <p class="text-base text-neutral-600 leading-relaxed">
+                      Atención prioritaria para empresas de Lambayeque con historial por placa y factura electrónica.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Protocolo de atención en 4 pasos (2x2 compacto en móvil, 4 cols en escritorio) -->
+              <div class="border-t border-neutral-200 pt-5 sm:pt-6">
+                <p class="text-sm font-semibold text-neutral-950 mb-3.5 sm:mb-4">Flujo de atención en taller</p>
+                <ol class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+                  <li>
+                    <span class="font-display-heading text-lg font-bold text-[#DC2626] tabular-nums">01.</span>
+                    <p class="font-semibold text-neutral-950 text-base leading-snug">Recepción y Checklist</p>
+                    <p class="text-sm text-neutral-600 mt-0.5">Inspección de 40 puntos.</p>
+                  </li>
+                  <li>
+                    <span class="font-display-heading text-lg font-bold text-[#DC2626] tabular-nums">02.</span>
+                    <p class="font-semibold text-neutral-950 text-base leading-snug">Cotización Clara</p>
+                    <p class="text-sm text-neutral-600 mt-0.5">Aprobación por WhatsApp.</p>
+                  </li>
+                  <li>
+                    <span class="font-display-heading text-lg font-bold text-[#DC2626] tabular-nums">03.</span>
+                    <p class="font-semibold text-neutral-950 text-base leading-snug">Ejecución Técnica</p>
+                    <p class="text-sm text-neutral-600 mt-0.5">Avances con fotos reales.</p>
+                  </li>
+                  <li>
+                    <span class="font-display-heading text-lg font-bold text-[#DC2626] tabular-nums">04.</span>
+                    <p class="font-semibold text-neutral-950 text-base leading-snug">Entrega Puntual</p>
+                    <p class="text-sm text-neutral-600 mt-0.5">Prueba final y garantía.</p>
+                  </li>
+                </ol>
+              </div>
+            </div>
+          </div>
+
+          <!-- Banda de Marcas Atendidas -->
+          <div class="mt-8 sm:mt-14 pt-6 sm:pt-8 border-t border-neutral-200">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2.5 md:gap-4">
+              <p class="text-sm font-semibold text-neutral-500 shrink-0">
+                Especialistas multimarca en Chiclayo:
+              </p>
+              <p class="text-sm sm:text-base font-semibold text-neutral-800 tracking-wide flex flex-wrap items-center gap-x-3 sm:gap-x-4 gap-y-1">
+                <span>Toyota</span>
+                <span aria-hidden="true" class="text-neutral-300">/</span>
+                <span>Hyundai</span>
+                <span aria-hidden="true" class="text-neutral-300">/</span>
+                <span>Kia</span>
+                <span aria-hidden="true" class="text-neutral-300">/</span>
+                <span>Mazda</span>
+                <span aria-hidden="true" class="text-neutral-300">/</span>
+                <span>Nissan</span>
+                <span aria-hidden="true" class="text-neutral-300">/</span>
+                <span>Suzuki</span>
+                <span aria-hidden="true" class="text-neutral-300">/</span>
+                <span>Volkswagen</span>
+                <span aria-hidden="true" class="text-neutral-300">/</span>
+                <span>Mitsubishi</span>
+                <span aria-hidden="true" class="text-neutral-300">/</span>
+                <span>Chevrolet</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- 5. CASOS REALES (CARRUSEL TÁCTIL MÓVIL / GRILLA 3 COLS)   -->
+      <!-- ========================================================= -->
+      <section id="testimonios" class="py-10 sm:py-16 lg:py-24 bg-white border-t border-neutral-200 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-3 sm:gap-4 mb-6 sm:mb-12">
+            <div class="max-w-2xl">
+              <p class="text-sm sm:text-base font-semibold text-[#DC2626] tracking-wide mb-1.5 sm:mb-2">
+                Resultados Comprobados
+              </p>
+              <h2 class="font-display-heading text-2xl sm:text-4xl font-bold text-neutral-950 leading-tight">
+                Casos atendidos y respaldo de conductores en Lambayeque
+              </h2>
+            </div>
+            <p class="text-sm md:text-base text-neutral-500 md:text-neutral-600 max-w-md flex items-center gap-1.5 md:block">
+              <span class="md:hidden font-medium text-neutral-700">Desliza para ver los casos reales</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 text-[#DC2626] md:hidden"></i>
+              <span class="hidden md:inline">
+                Experiencias documentadas de clientes particulares y jefaturas de flota que confían su operación diaria
+                a SERAUTO.
+              </span>
+            </p>
+          </div>
+
+          <!-- Carrusel snap táctil fluido en móvil / 3 columnas en md+ -->
+          <div class="flex md:grid md:grid-cols-3 gap-4 sm:gap-6 overflow-x-auto md:overflow-visible snap-x snap-mandatory no-scrollbar -mx-4 px-4 md:mx-0 md:px-0 pb-2 md:pb-0">
+            <!-- Caso 1 -->
+            <article class="w-[84vw] max-w-[21rem] md:w-auto md:max-w-none shrink-0 snap-start bg-neutral-50 border border-neutral-200 rounded-xl p-5 sm:p-7 flex flex-col justify-between">
+              <div>
+                <p class="text-sm text-neutral-500 mb-2.5 flex flex-wrap items-center gap-x-2 gap-y-1">
+                  <span>Toyota Hilux 2021</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Frenos y Suspensión</span>
+                </p>
+                <p class="font-display-heading text-2xl font-bold text-neutral-950 tabular-nums mb-2.5">
+                  Entrega el mismo día (4:00 p.m.)
+                </p>
+                <p class="text-neutral-700 text-base leading-relaxed">
+                  “Llegué por una vibración fuerte al frenar en la Panamericana. En SERAUTO midieron los discos delante de
+                  mí, enviaron un presupuesto exacto y entregaron la camioneta operativa a la hora pactada.”
+                </p>
+              </div>
+              <footer class="mt-5 pt-4 border-t border-neutral-200">
+                <p class="font-semibold text-base text-neutral-950">Carlos Mendoza Paredes</p>
+                <p class="text-sm text-neutral-500 mt-0.5">Jefe de Operaciones, Agroindustrias del Norte · Chiclayo</p>
+              </footer>
+            </article>
+
+            <!-- Caso 2 -->
+            <article class="w-[84vw] max-w-[21rem] md:w-auto md:max-w-none shrink-0 snap-start bg-neutral-50 border border-neutral-200 rounded-xl p-5 sm:p-7 flex flex-col justify-between">
+              <div>
+                <p class="text-sm text-neutral-500 mb-2.5 flex flex-wrap items-center gap-x-2 gap-y-1">
+                  <span>Mazda CX-5 2019</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Diagnóstico Computarizado</span>
+                </p>
+                <p class="font-display-heading text-2xl font-bold text-neutral-950 tabular-nums mb-2.5">
+                  Ahorro superior al 60% en reparación
+                </p>
+                <p class="text-neutral-700 text-base leading-relaxed">
+                  “En otros talleres querían cambiar toda la bomba de combustible por un testigo encendido. Aquí realizaron
+                  el escaneo electrónico, identificaron el sensor exacto y evitaron gastos innecesarios.”
+                </p>
+              </div>
+              <footer class="mt-5 pt-4 border-t border-neutral-200">
+                <p class="font-semibold text-base text-neutral-950">Patricia Quispe Delgado</p>
+                <p class="text-sm text-neutral-500 mt-0.5">Propietaria particular · Urb. Santa Victoria, Chiclayo</p>
+              </footer>
+            </article>
+
+            <!-- Caso 3 -->
+            <article class="w-[84vw] max-w-[21rem] md:w-auto md:max-w-none shrink-0 snap-start bg-neutral-50 border border-neutral-200 rounded-xl p-5 sm:p-7 flex flex-col justify-between">
+              <div>
+                <p class="text-sm text-neutral-500 mb-2.5 flex flex-wrap items-center gap-x-2 gap-y-1">
+                  <span>Hyundai Tucson 2020</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Aire Acondicionado</span>
+                </p>
+                <p class="font-display-heading text-2xl font-bold text-neutral-950 tabular-nums mb-2.5">
+                  Prueba UV y carga automatizada en 3 h
+                </p>
+                <p class="text-neutral-700 text-base leading-relaxed">
+                  “El aire dejó de enfriar en pleno verano. Detectaron una microfuga con tinte UV, reemplazaron el sello
+                  original y completaron el mantenimiento en el mismo día con total orden.”
+                </p>
+              </div>
+              <footer class="mt-5 pt-4 border-t border-neutral-200">
+                <p class="font-semibold text-base text-neutral-950">Jorge Luis Tafur Romero</p>
+                <p class="text-sm text-neutral-500 mt-0.5">Arquitecto · Pimentel, Lambayeque</p>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- 6. FORMULARIO EMPRESARIAL DE RESERVA Y SEDE (#contacto)   -->
+      <!-- ========================================================= -->
+      <section id="contacto" class="py-10 sm:py-16 lg:py-24 bg-neutral-50 border-t border-neutral-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <!-- Encabezado visible arriba en móvil para acceso directo al formulario -->
+          <div class="lg:hidden mb-6">
+            <p class="text-sm font-semibold text-[#DC2626] tracking-wide mb-1.5">Central de Reservas</p>
+            <h2 class="font-display-heading text-2xl sm:text-4xl font-bold text-neutral-950 leading-tight mb-2">
+              Agenda tu cita en SERAUTO Chiclayo
+            </h2>
+            <p class="text-neutral-600 text-base leading-relaxed">
+              Separa tu bahía de atención sin esperas. Tu reserva se envía directo a nuestro WhatsApp.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+            <!-- Información Corporativa de Sede (Abajo del formulario en móvil, Izquierda en escritorio) -->
+            <div class="lg:col-span-5 order-2 lg:order-1">
+              <div class="hidden lg:block">
+                <p class="text-base font-semibold text-[#DC2626] tracking-wide mb-2">Central de Reservas</p>
+                <h2 class="font-display-heading text-4xl lg:text-5xl font-bold text-neutral-950 leading-tight mb-4">
+                  Agenda tu cita en SERAUTO Chiclayo
+                </h2>
+                <p class="text-neutral-600 text-base leading-relaxed mb-8">
+                  Reserva tu bahía de atención para evitar esperas. Al confirmar, enviaremos el detalle de tu vehículo
+                  directamente a nuestro asesor de servicio por WhatsApp.
+                </p>
+              </div>
+
+              <div class="space-y-4 sm:space-y-5 border-t border-neutral-200 pt-6">
+                <div class="flex items-start gap-4">
+                  <span class="inline-flex items-center justify-center w-11 h-11 rounded-lg bg-[#0A0A0A] text-[#EF4444] shrink-0">
+                    <i data-lucide="map-pin" class="w-5 h-5"></i>
+                  </span>
+                  <div>
+                    <h3 class="font-semibold text-neutral-950 text-base">Dirección de Planta</h3>
+                    <p class="text-base text-neutral-600 mt-0.5">
+                      Calle Vicente Ruso <span class="tabular-nums">351</span><br />
+                      Chiclayo, Lambayeque, Perú
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-4">
+                  <span class="inline-flex items-center justify-center w-11 h-11 rounded-lg bg-[#0A0A0A] text-[#EF4444] shrink-0">
+                    <i data-lucide="clock" class="w-5 h-5"></i>
+                  </span>
+                  <div>
+                    <h3 class="font-semibold text-neutral-950 text-base">Horario de Atención</h3>
+                    <p class="text-base text-neutral-600 mt-0.5 tabular-nums">
+                      Lunes a Viernes: 8:00 a.m. – 6:00 p.m.<br />
+                      Sábados: 8:00 a.m. – 6:00 p.m.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-4">
+                  <span class="inline-flex items-center justify-center w-11 h-11 rounded-lg bg-[#0A0A0A] text-[#EF4444] shrink-0">
+                    <i data-lucide="phone" class="w-5 h-5"></i>
+                  </span>
+                  <div>
+                    <h3 class="font-semibold text-neutral-950 text-base">Central Telefónica y WhatsApp</h3>
+                    <a
+                      href="tel:+51985639002"
+                      class="inline-flex items-center min-h-[44px] text-base text-[#DC2626] hover:text-neutral-950 font-semibold tabular-nums transition-colors"
+                    >
+                      +51 985 639 002
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Acciones rápidas de contacto directo -->
+              <div class="mt-6 pt-6 border-t border-neutral-200 grid grid-cols-2 sm:flex sm:flex-row gap-3">
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Calle+Vicente+Ruso+351,+Chiclayo,+Peru"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="min-h-[48px] inline-flex items-center justify-center gap-2 bg-white hover:bg-neutral-100 text-neutral-900 border border-neutral-300 font-semibold text-sm sm:text-base px-4 py-2.5 rounded-lg transition-colors whitespace-nowrap"
+                >
+                  <i data-lucide="navigation" class="w-4 h-4 text-[#DC2626] shrink-0"></i>
+                  <span>Cómo llegar</span>
+                </a>
+                <a
+                  href="https://wa.me/51985639002?text=Hola%20SERAUTO%20Chiclayo%2C%20solicito%20informaci%C3%B3n%20para%20mantenimiento%20automotriz."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="min-h-[48px] inline-flex items-center justify-center gap-2 bg-[#0A0A0A] hover:bg-neutral-800 text-white font-semibold text-sm sm:text-base px-4 py-2.5 rounded-lg transition-colors whitespace-nowrap"
+                >
+                  <i data-lucide="message-circle" class="w-4 h-4 text-[#22C55E] shrink-0"></i>
+                  <span>Asesor en línea</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Tarjeta del Formulario Empresarial (Primero en móvil, Derecha en escritorio) -->
+            <div class="lg:col-span-7 order-1 lg:order-2">
+              <div class="bg-white border border-neutral-200 rounded-xl p-4 sm:p-8 lg:p-10">
+                <form id="booking-form" novalidate class="space-y-4 sm:space-y-5">
+                  <!-- Tipo de cliente (Particular / Empresa) -->
+                  <div>
+                    <span class="block text-base font-medium text-neutral-800 mb-2">Tipo de cliente</span>
+                    <div class="grid grid-cols-2 gap-2 p-1 bg-neutral-100 border border-neutral-200 rounded-lg">
+                      <button
+                        type="button"
+                        data-client-type="Particular"
+                        class="client-type-btn min-h-[44px] rounded-md bg-white text-neutral-950 border border-neutral-200 font-semibold text-sm sm:text-base px-3 py-2 transition-colors"
+                      >
+                        Particular
+                      </button>
+                      <button
+                        type="button"
+                        data-client-type="Flota / Empresa"
+                        class="client-type-btn min-h-[44px] rounded-md text-neutral-600 hover:text-neutral-950 font-medium text-sm sm:text-base px-3 py-2 transition-colors"
+                      >
+                        Flota / Empresa
+                      </button>
+                    </div>
+                    <input type="hidden" id="tipo-cliente" name="tipoCliente" value="Particular" />
+                  </div>
+
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+                    <!-- Nombre -->
+                    <div>
+                      <label for="cliente-nombre" class="block text-base font-medium text-neutral-800 mb-1.5 sm:mb-2">
+                        Nombre completo o empresa <span class="text-[#DC2626]">*</span>
+                      </label>
+                      <input
+                        type="text"
+                        id="cliente-nombre"
+                        name="nombre"
+                        required
+                        autocomplete="name"
+                        placeholder="Ej. Luis Alberto Ramírez"
+                        class="w-full min-h-[48px] rounded-lg bg-white border border-neutral-300 px-4 py-3 text-base text-neutral-950 placeholder-neutral-400 focus:border-[#DC2626] focus:outline-none focus:ring-1 focus:ring-[#DC2626] transition-colors"
+                      />
+                    </div>
+
+                    <!-- Celular / WhatsApp (+51) -->
+                    <div>
+                      <label for="cliente-telefono" class="block text-base font-medium text-neutral-800 mb-1.5 sm:mb-2">
+                        Celular / WhatsApp <span class="text-[#DC2626]">*</span>
+                      </label>
+                      <div class="flex min-h-[48px] rounded-lg bg-white border border-neutral-300 focus-within:border-[#DC2626] focus-within:ring-1 focus-within:ring-[#DC2626] transition-colors overflow-hidden">
+                        <span class="inline-flex items-center px-3.5 text-base font-semibold text-neutral-700 bg-neutral-100 border-r border-neutral-300 tabular-nums select-none shrink-0">
+                          +51
+                        </span>
+                        <input
+                          type="tel"
+                          id="cliente-telefono"
+                          name="telefono"
+                          required
+                          inputmode="numeric"
+                          maxlength="9"
+                          placeholder="987 654 321"
+                          class="w-full min-w-0 bg-transparent px-4 py-3 text-base text-neutral-950 placeholder-neutral-400 tabular-nums focus:outline-none"
+                        />
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+                    <!-- Marca y Modelo -->
+                    <div>
+                      <label for="vehiculo-modelo" class="block text-base font-medium text-neutral-800 mb-1.5 sm:mb-2">
+                        Marca, Modelo y Año <span class="text-[#DC2626]">*</span>
+                      </label>
+                      <input
+                        type="text"
+                        id="vehiculo-modelo"
+                        name="vehiculo"
+                        required
+                        placeholder="Ej. Toyota Corolla 2021"
+                        class="w-full min-h-[48px] rounded-lg bg-white border border-neutral-300 px-4 py-3 text-base text-neutral-950 placeholder-neutral-400 focus:border-[#DC2626] focus:outline-none focus:ring-1 focus:ring-[#DC2626] transition-colors"
+                      />
+                    </div>
+
+                    <!-- Placa (opcional) -->
+                    <div>
+                      <label for="vehiculo-placa" class="block text-base font-medium text-neutral-800 mb-1.5 sm:mb-2">
+                        Placa <span class="text-sm font-normal text-neutral-500">(opcional)</span>
+                      </label>
+                      <input
+                        type="text"
+                        id="vehiculo-placa"
+                        name="placa"
+                        maxlength="10"
+                        placeholder="Ej. M5D-262"
+                        class="w-full min-h-[48px] rounded-lg bg-white border border-neutral-300 px-4 py-3 text-base text-neutral-950 uppercase placeholder:normal-case placeholder-neutral-400 tabular-nums focus:border-[#DC2626] focus:outline-none focus:ring-1 focus:ring-[#DC2626] transition-colors"
+                      />
+                    </div>
+                  </div>
+
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+                    <!-- Fecha preferida -->
+                    <div>
+                      <label for="cita-fecha" class="block text-base font-medium text-neutral-800 mb-1.5 sm:mb-2">
+                        Fecha preferida <span class="text-[#DC2626]">*</span>
+                      </label>
+                      <input
+                        type="date"
+                        id="cita-fecha"
+                        name="fecha"
+                        required
+                        class="w-full min-h-[48px] rounded-lg bg-white border border-neutral-300 px-4 py-3 text-base text-neutral-950 tabular-nums focus:border-[#DC2626] focus:outline-none focus:ring-1 focus:ring-[#DC2626] transition-colors"
+                      />
+                    </div>
+
+                    <!-- Servicio requerido -->
+                    <div>
+                      <label for="servicio-requerido" class="block text-base font-medium text-neutral-800 mb-1.5 sm:mb-2">
+                        Servicio requerido <span class="text-[#DC2626]">*</span>
+                      </label>
+                      <select
+                        id="servicio-requerido"
+                        name="servicio"
+                        required
+                        class="w-full min-h-[48px] rounded-lg bg-white border border-neutral-300 px-4 py-3 text-base text-neutral-950 focus:border-[#DC2626] focus:outline-none focus:ring-1 focus:ring-[#DC2626] transition-colors"
+                      >
+                        <option value="">Selecciona un servicio...</option>
+                        <option value="Mecánica General">Mecánica General</option>
+                        <option value="Mantenimiento Preventivo">Mantenimiento Preventivo</option>
+                        <option value="Diagnóstico Computarizado">Diagnóstico Computarizado</option>
+                        <option value="Frenos y Suspensión">Frenos y Suspensión</option>
+                        <option value="Cambio de Aceite y Filtros">Cambio de Aceite y Filtros</option>
+                        <option value="Aire Acondicionado">Aire Acondicionado</option>
+                        <option value="Evaluación Técnica / Flota">Evaluación Técnica / Flota</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <!-- Detalle adicional opcional -->
+                  <div>
+                    <label for="cita-notas" class="block text-base font-medium text-neutral-800 mb-1.5 sm:mb-2">
+                      Síntoma o requerimiento <span class="text-sm font-normal text-neutral-500">(opcional)</span>
+                    </label>
+                    <input
+                      type="text"
+                      id="cita-notas"
+                      name="notas"
+                      maxlength="160"
+                      placeholder="Ej. Mantenimiento de 40,000 km o revisión de frenos"
+                      class="w-full min-h-[48px] rounded-lg bg-white border border-neutral-300 px-4 py-3 text-base text-neutral-950 placeholder-neutral-400 focus:border-[#DC2626] focus:outline-none focus:ring-1 focus:ring-[#DC2626] transition-colors"
+                    />
+                  </div>
+
+                  <!-- Contenedor de error de validación accesible (texto + icono) -->
+                  <div
+                    id="form-error"
+                    role="alert"
+                    class="hidden rounded-lg bg-red-50 border border-red-300 px-4 py-3 text-base text-red-800 flex items-start gap-2.5"
+                  >
+                    <i data-lucide="alert-circle" class="w-5 h-5 text-[#DC2626] shrink-0 mt-0.5"></i>
+                    <span id="form-error-text"></span>
+                  </div>
+
+                  <!-- Botón de envío -->
+                  <div class="pt-2">
+                    <button
+                      type="submit"
+                      class="w-full min-h-[48px] inline-flex items-center justify-center gap-2.5 bg-[#DC2626] hover:bg-[#B91C1C] active:scale-[0.99] text-white font-semibold text-base px-6 py-3.5 rounded-lg transition-all duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-950"
+                    >
+                      <i data-lucide="calendar-check" class="w-5 h-5"></i>
+                      <span>Confirmar Reserva de Cita</span>
+                    </button>
+                    <p class="text-sm text-neutral-500 mt-3 text-center">
+                      Atención de lunes a sábado en Chiclayo. Sin costo por evaluación preliminar de cita.
+                    </p>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ========================================================= -->
+    <!-- 7. PIE DE PÁGINA CORPORATIVO (FOOTER)                     -->
+    <!-- ========================================================= -->
+    <footer class="bg-[#0A0A0A] border-t border-neutral-800 pb-20 sm:pb-0">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10">
+          <!-- Marca -->
+          <div>
+            <a href="#inicio" class="inline-flex items-center mb-4">
+              <span class="inline-flex items-center justify-center bg-white rounded-md px-3 py-2 w-[9.5rem] sm:w-[10.5rem] max-w-full aspect-[660/408]">
+                <img
+                  src="/assets/aistudio/aasd_46b576b2.png"
+                  alt="SERAUTO Taller Automotriz"
+                  referrerpolicy="no-referrer"
+                  loading="lazy"
+                  decoding="async"
+                  class="w-full h-full object-contain"
+                  onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 140 40%22%3E%3Ctext x=%224%22 y=%2228%22 font-family=%22sans-serif%22 font-weight=%22800%22 font-size=%2224%22 fill=%22%230a0a0a%22%3ESER%3Ctspan fill=%22%23dc2626%22%3EAUTO%3C/tspan%3E%3C/text%3E%3C/svg%3E';"
+                />
+              </span>
+            </a>
+            <p class="text-base text-neutral-400 leading-relaxed">
+              Centro automotriz especializado en mantenimiento preventivo, diagnóstico computarizado, mecánica general y
+              flotas corporativas en Chiclayo, Lambayeque, Perú.
+            </p>
+          </div>
+
+          <!-- Enlaces Rápidos -->
+          <div>
+            <h3 class="text-base font-semibold text-white mb-2 sm:mb-3">Navegación</h3>
+            <ul class="grid grid-cols-2 sm:grid-cols-1 gap-x-4 text-base text-neutral-400">
+              <li>
+                <a href="#inicio" class="inline-flex items-center min-h-[44px] hover:text-[#EF4444] transition-colors">Inicio</a>
+              </li>
+              <li>
+                <a href="#servicios" class="inline-flex items-center min-h-[44px] hover:text-[#EF4444] transition-colors">Especialidades</a>
+              </li>
+              <li>
+                <a href="#nosotros" class="inline-flex items-center min-h-[44px] hover:text-[#EF4444] transition-colors">Estándar Operativo</a>
+              </li>
+              <li>
+                <a href="#testimonios" class="inline-flex items-center min-h-[44px] hover:text-[#EF4444] transition-colors">Casos Reales</a>
+              </li>
+              <li>
+                <a href="#contacto" class="inline-flex items-center min-h-[44px] hover:text-[#EF4444] transition-colors">Central de Citas</a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Dirección y Contacto -->
+          <div>
+            <h3 class="text-base font-semibold text-white mb-3">Planta y Contacto</h3>
+            <ul class="space-y-2 text-base text-neutral-400">
+              <li class="flex items-start gap-2.5 py-1">
+                <i data-lucide="map-pin" class="w-5 h-5 text-[#EF4444] shrink-0 mt-0.5"></i>
+                <span>Calle Vicente Ruso <span class="tabular-nums">351</span>, Chiclayo, Perú</span>
+              </li>
+              <li>
+                <a href="tel:+51985639002" class="inline-flex items-center gap-2.5 min-h-[44px] hover:text-white tabular-nums transition-colors">
+                  <i data-lucide="phone" class="w-5 h-5 text-[#EF4444] shrink-0"></i>
+                  <span>+51 985 639 002</span>
+                </a>
+              </li>
+              <li>
+                <a href="mailto:citas@serautochiclayo.pe" class="inline-flex items-center gap-2.5 min-h-[44px] hover:text-white break-all transition-colors">
+                  <i data-lucide="mail" class="w-5 h-5 text-[#EF4444] shrink-0"></i>
+                  <span>citas@serautochiclayo.pe</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Horarios -->
+          <div>
+            <h3 class="text-base font-semibold text-white mb-3">Horarios de Atención</h3>
+            <dl class="space-y-2.5 text-base text-neutral-400 tabular-nums">
+              <div class="flex justify-between gap-4">
+                <dt>Lunes – Viernes</dt>
+                <dd class="text-neutral-200 text-right">8:00 a.m. – 6:00 p.m.</dd>
+              </div>
+              <div class="flex justify-between gap-4">
+                <dt>Sábados</dt>
+                <dd class="text-neutral-200 text-right">8:00 a.m. – 6:00 p.m.</dd>
+              </div>
+              <div class="flex justify-between gap-4">
+                <dt>Domingos</dt>
+                <dd class="text-neutral-500 text-right">Cerrado</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+
+        <div class="mt-8 sm:mt-10 pt-6 border-t border-neutral-800 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-neutral-400 text-center sm:text-left">
+          <p>&copy; <span id="current-year">2026</span> SERAUTO Taller Automotriz. Todos los derechos reservados.</p>
+          <p>Chiclayo · Lambayeque · Perú</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ========================================================= -->
+    <!-- 8. BOTÓN FLOTANTE DE WHATSAPP                             -->
+    <!-- ========================================================= -->
+    <a
+      href="https://wa.me/51985639002?text=Hola%20SERAUTO%20Chiclayo%2C%20quisiera%20consultar%20por%20un%20servicio%20automotriz."
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Chatear con SERAUTO por WhatsApp"
+      class="fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-40 inline-flex items-center justify-center gap-2.5 bg-[#16A34A] hover:bg-[#15803D] text-white font-semibold text-base min-h-[48px] min-w-[48px] px-4 sm:px-5 rounded-full shadow-lg border border-black/15 transition-transform duration-150 hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-950"
+    >
+      <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+        <path
+          d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.11.55 4.17 1.6 5.98L0 24l6.23-1.63a11.92 11.92 0 0 0 5.83 1.49h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.43zm-8.46 18.36h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.22-3.7.97.99-3.61-.24-.37a9.89 9.89 0 0 1-1.52-5.28c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.47-4.44 9.91-9.92 9.91zm5.44-7.42c-.3-.15-1.76-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.09 4.49.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"
+        />
+      </svg>
+      <span class="whitespace-nowrap">WhatsApp</span>
+      <span class="hidden sm:inline whitespace-nowrap -ml-1">SERAUTO</span>
+    </a>
+
+    <!-- ========================================================= -->
+    <!-- 9. MODAL DE CONFIRMACIÓN DE CITA                          -->
+    <!-- ========================================================= -->
+    <div
+      id="confirmation-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      class="hidden fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-4 bg-black/65 backdrop-blur-sm"
+    >
+      <div class="w-full max-w-lg max-h-[90dvh] overflow-y-auto rounded-t-2xl sm:rounded-xl bg-white border border-neutral-200 shadow-2xl">
+        <!-- Indicador táctil superior estilo Bottom Sheet en móvil -->
+        <div class="sm:hidden pt-3 pb-1 flex justify-center">
+          <span class="w-10 h-1.5 rounded-full bg-neutral-300" aria-hidden="true"></span>
+        </div>
+
+        <div class="p-4 sm:p-8">
+          <div class="flex items-start justify-between gap-3 mb-4 sm:mb-5">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200 shrink-0">
+                <i data-lucide="check-circle-2" class="w-6 h-6"></i>
+              </span>
+              <div>
+                <p class="text-sm font-semibold text-emerald-700">Orden de Cita Generada</p>
+                <h3 id="modal-title" class="font-display-heading text-2xl font-bold text-neutral-950">
+                  ¡Cita pre-reservada en SERAUTO!
+                </h3>
+              </div>
+            </div>
+            <button
+              id="close-modal-x"
+              type="button"
+              aria-label="Cerrar ventana de confirmación"
+              class="inline-flex items-center justify-center min-w-[44px] min-h-[44px] rounded-lg text-neutral-500 hover:text-neutral-950 hover:bg-neutral-100 transition-colors shrink-0"
+            >
+              <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+          </div>
+
+          <p class="text-base text-neutral-600 leading-relaxed mb-5">
+            Se preparó el resumen técnico de tu vehículo para enviarlo directamente al WhatsApp de SERAUTO Chiclayo (<span class="font-medium text-neutral-900 tabular-nums">+51 985 639 002</span>). Si no se abrió automáticamente, pulsa el botón verde.
+          </p>
+
+          <dl class="rounded-lg bg-neutral-50 border border-neutral-200 p-4 space-y-3 text-base mb-6">
+            <div class="flex flex-col sm:flex-row sm:justify-between gap-0.5 sm:gap-4">
+              <dt class="text-sm sm:text-base text-neutral-500">Código de referencia</dt>
+              <dd id="summary-code" class="font-semibold text-[#DC2626] tabular-nums sm:text-right"></dd>
+            </div>
+            <div class="flex flex-col sm:flex-row sm:justify-between gap-0.5 sm:gap-4">
+              <dt class="text-sm sm:text-base text-neutral-500">Tipo / Cliente</dt>
+              <dd id="summary-name" class="font-medium text-neutral-950 sm:text-right"></dd>
+            </div>
+            <div class="flex flex-col sm:flex-row sm:justify-between gap-0.5 sm:gap-4">
+              <dt class="text-sm sm:text-base text-neutral-500">WhatsApp</dt>
+              <dd id="summary-phone" class="font-medium text-neutral-950 tabular-nums sm:text-right"></dd>
+            </div>
+            <div class="flex flex-col sm:flex-row sm:justify-between gap-0.5 sm:gap-4">
+              <dt class="text-sm sm:text-base text-neutral-500">Vehículo</dt>
+              <dd id="summary-vehicle" class="font-medium text-neutral-950 sm:text-right"></dd>
+            </div>
+            <div class="flex flex-col sm:flex-row sm:justify-between gap-0.5 sm:gap-4">
+              <dt class="text-sm sm:text-base text-neutral-500">Servicio</dt>
+              <dd id="summary-service" class="font-medium text-neutral-950 sm:text-right"></dd>
+            </div>
+            <div class="flex flex-col sm:flex-row sm:justify-between gap-0.5 sm:gap-4">
+              <dt class="text-sm sm:text-base text-neutral-500">Fecha preferida</dt>
+              <dd id="summary-date" class="font-medium text-neutral-950 tabular-nums sm:text-right"></dd>
+            </div>
+          </dl>
+
+          <div class="flex flex-col sm:flex-row gap-3">
+            <a
+              id="summary-whatsapp-link"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full sm:flex-1 min-h-[48px] inline-flex items-center justify-center gap-2 bg-[#16A34A] hover:bg-[#15803D] text-white font-semibold text-base px-5 py-3 rounded-lg transition-colors"
+            >
+              <i data-lucide="message-circle" class="w-5 h-5"></i>
+              <span>Enviar resumen por WhatsApp</span>
+            </a>
+            <button
+              id="close-modal-btn"
+              type="button"
+              class="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center bg-[#0A0A0A] hover:bg-neutral-800 text-white font-semibold text-base px-5 py-3 rounded-lg transition-colors"
+            >
+              Entendido
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========================================================= -->
+    <!-- JAVASCRIPT PURO: Navegación, tipo cliente y cita WhatsApp -->
+    <!-- ========================================================= -->
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        if (window.lucide) {
+          window.lucide.createIcons();
+        }
+
+        const yearEl = document.getElementById('current-year');
+        if (yearEl) {
+          yearEl.textContent = String(new Date().getFullYear());
+        }
+
+        // -------------------------------------------------------
+        // 1. Menú móvil y elevación de navbar al desplazarse
+        // -------------------------------------------------------
+        const navbarEl = document.getElementById('navbar');
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const iconOpen = document.getElementById('menu-icon-open');
+        const iconClose = document.getElementById('menu-icon-close');
+        const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+        window.addEventListener(
+          'scroll',
+          () => {
+            if (!navbarEl) return;
+            navbarEl.classList.toggle('shadow-sm', window.scrollY > 12);
+          },
+          { passive: true }
+        );
+
+        function setMobileMenuOpen(isOpen) {
+          if (!mobileMenu || !mobileMenuBtn) return;
+          mobileMenu.classList.toggle('hidden', !isOpen);
+          mobileMenuBtn.setAttribute('aria-expanded', String(isOpen));
+          if (iconOpen && iconClose) {
+            iconOpen.classList.toggle('hidden', isOpen);
+            iconClose.classList.toggle('hidden', !isOpen);
+          }
+        }
+
+        if (mobileMenuBtn) {
+          mobileMenuBtn.addEventListener('click', () => {
+            const isCurrentlyOpen = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+            setMobileMenuOpen(!isCurrentlyOpen);
+          });
+        }
+
+        mobileNavLinks.forEach((link) => {
+          link.addEventListener('click', () => setMobileMenuOpen(false));
+        });
+
+        // Resaltar enlace de navegación activo según sección visible
+        const navLinks = document.querySelectorAll('.nav-link');
+        const sections = document.querySelectorAll('main > section[id]');
+        if ('IntersectionObserver' in window && sections.length && navLinks.length) {
+          const observer = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  const id = entry.target.getAttribute('id');
+                  navLinks.forEach((link) => {
+                    link.classList.toggle('is-active', link.getAttribute('data-nav-target') === id);
+                  });
+                }
+              });
+            },
+            { rootMargin: '-35% 0px -55% 0px' }
+          );
+          sections.forEach((sec) => observer.observe(sec));
+        }
+
+        // -------------------------------------------------------
+        // 2. Desplazamiento suave con compensación del header fijo
+        // -------------------------------------------------------
+        const getNavbarHeight = () => (navbarEl ? navbarEl.offsetHeight : 56);
+
+        document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+          anchor.addEventListener('click', (e) => {
+            const href = anchor.getAttribute('href');
+            if (!href || href === '#') return;
+            const target = document.querySelector(href);
+            if (!target) return;
+            e.preventDefault();
+            const top = target.getBoundingClientRect().top + window.scrollY - getNavbarHeight();
+            window.scrollTo({
+              top: Math.max(0, top),
+              behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
+            });
+          });
+        });
+
+        // -------------------------------------------------------
+        // 3. Preselección de especialidad al hacer clic en tarjeta
+        // -------------------------------------------------------
+        const serviceCards = document.querySelectorAll('.service-card');
+        const serviceSelect = document.getElementById('servicio-requerido');
+        const contactSection = document.getElementById('contacto');
+
+        serviceCards.forEach((card) => {
+          card.addEventListener('click', () => {
+            const selectedService = card.getAttribute('data-service');
+            if (serviceSelect && selectedService) {
+              serviceSelect.value = selectedService;
+            }
+            if (contactSection) {
+              const top = contactSection.getBoundingClientRect().top + window.scrollY - getNavbarHeight();
+              window.scrollTo({
+                top: Math.max(0, top),
+                behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
+              });
+            }
+            setTimeout(() => {
+              const nameInput = document.getElementById('cliente-nombre');
+              if (nameInput) nameInput.focus({ preventScroll: true });
+            }, 350);
+          });
+        });
+
+        // -------------------------------------------------------
+        // 4. Selector Tipo de Cliente (Particular / Flota)
+        // -------------------------------------------------------
+        const clientTypeBtns = document.querySelectorAll('.client-type-btn');
+        const clientTypeInput = document.getElementById('tipo-cliente');
+
+        clientTypeBtns.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const typeValue = btn.getAttribute('data-client-type') || 'Particular';
+            if (clientTypeInput) clientTypeInput.value = typeValue;
+
+            clientTypeBtns.forEach((b) => {
+              const isSelected = b === btn;
+              b.classList.toggle('bg-white', isSelected);
+              b.classList.toggle('text-neutral-950', isSelected);
+              b.classList.toggle('border', isSelected);
+              b.classList.toggle('border-neutral-200', isSelected);
+              b.classList.toggle('font-semibold', isSelected);
+              b.classList.toggle('text-neutral-600', !isSelected);
+              b.classList.toggle('font-medium', !isSelected);
+            });
+          });
+        });
+
+        // -------------------------------------------------------
+        // 5. Configuración de fecha mínima y Formulario + WhatsApp
+        // -------------------------------------------------------
+        const dateInput = document.getElementById('cita-fecha');
+        const phoneInput = document.getElementById('cliente-telefono');
+        const plateInput = document.getElementById('vehiculo-placa');
+        const bookingForm = document.getElementById('booking-form');
+        const formError = document.getElementById('form-error');
+        const formErrorText = document.getElementById('form-error-text');
+
+        const today = new Date();
+        const toIsoDate = (d) => {
+          const y = d.getFullYear();
+          const m = String(d.getMonth() + 1).padStart(2, '0');
+          const day = String(d.getDate()).padStart(2, '0');
+          return `${y}-${m}-${day}`;
+        };
+        const todayStr = toIsoDate(today);
+        const defaultDate = new Date(today);
+        if (defaultDate.getDay() === 0) {
+          defaultDate.setDate(defaultDate.getDate() + 1);
+        }
+        const defaultDateStr = toIsoDate(defaultDate);
+        if (dateInput) {
+          dateInput.setAttribute('min', todayStr);
+          dateInput.value = defaultDateStr;
+        }
+
+        if (phoneInput) {
+          phoneInput.addEventListener('input', () => {
+            phoneInput.value = phoneInput.value.replace(/\D/g, '').slice(0, 9);
+          });
+        }
+
+        if (plateInput) {
+          plateInput.addEventListener('input', () => {
+            plateInput.value = plateInput.value.toUpperCase().replace(/[^A-Z0-9-]/g, '').slice(0, 10);
+          });
+        }
+
+        function showError(message) {
+          if (!formError || !formErrorText) return;
+          formErrorText.textContent = message;
+          formError.classList.remove('hidden');
+        }
+
+        function hideError() {
+          if (!formError) return;
+          formError.classList.add('hidden');
+        }
+
+        const modal = document.getElementById('confirmation-modal');
+        const closeModalX = document.getElementById('close-modal-x');
+        const closeModalBtn = document.getElementById('close-modal-btn');
+
+        function closeConfirmationModal() {
+          if (!modal) return;
+          modal.classList.add('hidden');
+          document.body.style.overflow = '';
+        }
+
+        function openConfirmationModal(data) {
+          if (!modal) return '';
+          document.getElementById('summary-code').textContent = data.code;
+          document.getElementById('summary-name').textContent = `${data.tipoCliente} · ${data.nombre}`;
+          document.getElementById('summary-phone').textContent = `+51 ${data.telefono}`;
+          document.getElementById('summary-vehicle').textContent = data.placa
+            ? `${data.vehiculo} (${data.placa})`
+            : data.vehiculo;
+          document.getElementById('summary-service').textContent = data.servicio;
+          document.getElementById('summary-date').textContent = data.fechaFormateada;
+
+          const lines = [
+            `Hola SERAUTO Chiclayo, solicito confirmar mi cita (${data.code}):`,
+            `• Tipo: ${data.tipoCliente}`,
+            `• Nombre / Empresa: ${data.nombre}`,
+            `• Celular: +51 ${data.telefono}`,
+            `• Vehículo: ${data.vehiculo}${data.placa ? ` (Placa: ${data.placa})` : ''}`,
+            `• Servicio: ${data.servicio}`,
+            `• Fecha preferida: ${data.fechaFormateada}`,
+          ];
+          if (data.notas) {
+            lines.push(`• Detalle: ${data.notas}`);
+          }
+
+          const waText = encodeURIComponent(lines.join('\n'));
+          const waUrl = `https://wa.me/51985639002?text=${waText}`;
+          const waLink = document.getElementById('summary-whatsapp-link');
+          waLink.href = waUrl;
+
+          modal.classList.remove('hidden');
+          document.body.style.overflow = 'hidden';
+          if (closeModalBtn) closeModalBtn.focus();
+
+          return waUrl;
+        }
+
+        if (closeModalX) closeModalX.addEventListener('click', closeConfirmationModal);
+        if (closeModalBtn) closeModalBtn.addEventListener('click', closeConfirmationModal);
+        if (modal) {
+          modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeConfirmationModal();
+          });
+        }
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape') {
+            setMobileMenuOpen(false);
+            closeConfirmationModal();
+          }
+        });
+
+        if (bookingForm) {
+          bookingForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            hideError();
+
+            const tipoCliente = (clientTypeInput && clientTypeInput.value) || 'Particular';
+            const nombre = document.getElementById('cliente-nombre').value.trim();
+            const telefono = document.getElementById('cliente-telefono').value.replace(/\D/g, '');
+            const vehiculo = document.getElementById('vehiculo-modelo').value.trim();
+            const placa = document.getElementById('vehiculo-placa').value.trim();
+            const servicio = document.getElementById('servicio-requerido').value;
+            const fecha = document.getElementById('cita-fecha').value;
+            const notas = document.getElementById('cita-notas').value.trim();
+
+            if (nombre.length < 3) {
+              showError('Por favor ingresa tu nombre completo o razón social.');
+              document.getElementById('cliente-nombre').focus();
+              return;
+            }
+
+            if (!/^9\d{8}$/.test(telefono)) {
+              showError('Ingresa un número de celular peruano válido de 9 dígitos (ejemplo: 987654321).');
+              document.getElementById('cliente-telefono').focus();
+              return;
+            }
+
+            if (vehiculo.length < 3) {
+              showError('Indica la marca, modelo y año de tu vehículo (ejemplo: Toyota Yaris 2020).');
+              document.getElementById('vehiculo-modelo').focus();
+              return;
+            }
+
+            if (!fecha) {
+              showError('Selecciona una fecha preferida para tu cita.');
+              document.getElementById('cita-fecha').focus();
+              return;
+            }
+
+            const [year, month, day] = fecha.split('-').map(Number);
+            const selectedDate = new Date(year, month - 1, day);
+            if (selectedDate.getDay() === 0) {
+              showError('Nuestro taller atiende de lunes a sábado. Por favor elige otro día disponible.');
+              document.getElementById('cita-fecha').focus();
+              return;
+            }
+
+            if (!servicio) {
+              showError('Selecciona el servicio que necesita tu vehículo.');
+              document.getElementById('servicio-requerido').focus();
+              return;
+            }
+
+            const fechaFormateada = selectedDate.toLocaleDateString('es-PE', {
+              weekday: 'long',
+              day: '2-digit',
+              month: 'long',
+              year: 'numeric',
+            });
+
+            const randomCode = 'SRT-' + String(Math.floor(1000 + Math.random() * 9000));
+
+            const waUrl = openConfirmationModal({
+              code: randomCode,
+              tipoCliente,
+              nombre,
+              telefono,
+              vehiculo,
+              placa,
+              servicio,
+              notas,
+              fechaFormateada: fechaFormateada.charAt(0).toUpperCase() + fechaFormateada.slice(1),
+            });
+
+            // Abrir WhatsApp directamente mediante enlace temporal sin usar window.open
+            if (waUrl) {
+              const directWa = document.createElement('a');
+              directWa.href = waUrl;
+              directWa.target = '_blank';
+              directWa.rel = 'noopener noreferrer';
+              directWa.style.display = 'none';
+              document.body.appendChild(directWa);
+              directWa.click();
+              document.body.removeChild(directWa);
+            }
+
+            bookingForm.reset();
+            if (dateInput) dateInput.value = defaultDateStr;
+            if (clientTypeBtns.length) clientTypeBtns[0].click();
+          });
+        }
+      });
+    </script>
+  </body>
+</html>

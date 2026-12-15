@@ -1,0 +1,8 @@
+{
+  "name": "SERAUTO Taller Automotriz - Chiclayo",
+  "description": "Taller automotriz profesional en Chiclayo, Lambayeque, Perú. Especialistas en mecánica general, mantenimiento preventivo, diagnóstico computarizado, frenos, suspensión, cambio de aceite y aire acondicionado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
